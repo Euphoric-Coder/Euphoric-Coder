@@ -22,12 +22,17 @@ Building scalable web and mobile applications, intelligent systems, and real-tim
 
 ### Featured Projects
 
-- **CityCare Web** — Civic issue management platform with real-time workflows, geospatial intelligence, RBAC, and SLA monitoring.
-- **CityCare Mobile** — React Native officer application with GPS-based check-in/out, field verification, and real-time task management.
-- **NarraView** — Amazon Fire TV application delivering scene-aware and interactive video experiences.
-- **MediCura HMIS** — Integrated hospital management system with clinical and administrative workflows.
-- **[Live Story](https://github.com/Euphoric-Coder/Live-Story)** — Interactive life visualization platform; Top 3 hackathon finalist.
-- **[ColdConnect](https://github.com/Euphoric-Coder/ColdConnect)** — AI-powered professional outreach using RAG and semantic search.
+- [**CityCare Web**](https://github.com/Euphoric-Coder/CityCare---Civic-Issue-Reporting---Transparency-Hub) — End-to-end civic issue management platform featuring multi-role authentication, geospatial issue reporting, intelligent duplicate detection, automated officer assignment, SLA monitoring, escalation management, real-time analytics, and transparent resolution workflows.
+
+- [**CityCare Mobile**](https://github.com/Euphoric-Coder/CityCare---Staff-App-for-Unit-Officer---Field-Officer) — React Native application for Unit and Field Officers featuring GPS-based check-in/out, proximity validation, real-time task management, category-specific work checklists, photographic evidence collection, field verification, and synchronized approval workflows.
+
+- [**NarraView**](https://github.com/Euphoric-Coder/NarraView) — Interactive Amazon Fire TV application designed to enhance video consumption through scene-aware experiences, contextual storytelling, and immersive content exploration.
+
+- [**MediCura HMIS**](https://github.com/Euphoric-Coder/MediCura---Hospital-Medical-Information-System) — Comprehensive hospital management platform integrating role-based dashboards, appointment scheduling, clinical consultations, digital prescriptions, pharmacy operations, and administrative monitoring.
+
+- [**Live Story**](https://github.com/Euphoric-Coder/Live-Story) — Interactive life-in-weeks visualization platform for tracking memories, milestones, and personal goals through dynamic timelines and exportable visual reports. **Top 3 Hackathon Finalist.**
+
+- [**ColdConnect**](https://github.com/Euphoric-Coder/ColdConnect) — AI-powered professional outreach platform leveraging retrieval-augmented generation (RAG), semantic search, resume analysis, and job description processing to generate personalized cold emails.
 
 ### Currently Building
 
