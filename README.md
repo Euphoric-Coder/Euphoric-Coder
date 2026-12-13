@@ -44,3 +44,31 @@ Building scalable web and mobile applications, intelligent systems, and real-tim
 
 - Former Technical Associate Intern at Rouge International.
 - Codeforces Expert (1654) | CodeChef 5★ (2103).
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Euphoric-Coder&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" height="170" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Euphoric-Coder&theme=tokyonight&show_icons=true&hide_border=true&layout=compact" height="170" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Euphoric-Coder&theme=tokyonight&hide_border=true" height="180" />
+
+</div>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Euphoric-Coder&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
